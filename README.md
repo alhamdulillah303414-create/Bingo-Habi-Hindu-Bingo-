@@ -1,44 +1,46 @@
-Bing Habi Hindu Bingo 🎱
+🎱 Bingo Habi
 
-Bing Habi Hindu Bingo is an online Telegram Bingo game.
+Bingo Habi is an online Telegram Bingo game supporting Afaan Oromoo and Amharic.
 
 Features
 
-- Supports Afaan Oromoo and Amharic.
-- Players can join the Bingo game.
-- Players receive Bingo Cartella cards.
-- Admin controls the game and calls numbers.
-- Players can track called numbers.
-- The first player to get Bingo wins.
-- Supports Ethiopian Birr (ETB).
+- Afaan Oromoo and Amharic language support
+- Player registration
+- Automatic Bingo Cartella cards
+- Admin controls the game
+- Admin calls Bingo numbers
+- Players track called numbers
+- First player to complete Bingo wins the full prize
+- Ethiopian Birr (ETB) support
 
 Game Rules
 
-- The first player to get Bingo is the winner.
+- Registration fee: 10 ETB
+- First player to get Bingo wins.
 - Only the admin can call numbers.
-- A new game can be started by the admin.
+- Admin can start a new game.
 
 Commands
 
-- "/start" - Start the bot.
-- "/lang om" - Select Afaan Oromoo.
-- "/lang am" - Select Amharic.
-- "/join" - Join the game.
-- "/card" - View your card.
-- "/status" - View called numbers.
-- "/bingo" - Check Bingo.
-- "/draw" - Call a number (admin only).
-- "/newgame" - Start a new game (admin only).
+- "/start" - Start the bot
+- "/lang om" - Afaan Oromoo
+- "/lang am" - Amharic
+- "/join" - Join the game
+- "/card" - View your Bingo card
+- "/status" - View called numbers
+- "/bingo" - Check Bingo
+- "/draw" - Call a number (Admin)
+- "/newgame" - Start a new game (Admin)
 
 Installation
 
-Install dependencies:
-
-"pip install -r requirements.txt"
+pip install -r requirements.txt
 
 Environment Variables
 
-- "BOT_TOKEN" - Your Telegram bot token.
-- "ADMIN_ID" - Your Telegram user ID.
+- "BOT_TOKEN" - Telegram bot token
+- "ADMIN_ID" - Telegram admin ID
 
-Note: Real-money payments and prize payouts are not yet implemented. Confirm applicable local laws and payment-provider rules before enabling paid play or cash prizes.
+Important
+
+Real-money payments and prize payouts must be implemented separately.
